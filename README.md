@@ -3,6 +3,7 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/linkxtr/filament-qrcode.svg?style=flat-square)](https://packagist.org/packages/linkxtr/filament-qrcode)
 [![Total Downloads](https://img.shields.io/packagist/dt/linkxtr/filament-qrcode.svg?style=flat-square)](https://packagist.org/packages/linkxtr/filament-qrcode)
 [![GitHub Tests Action Status](https://img.shields.io/github/actions/workflow/status/linkxtr/filament-qrcode/run-tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/linkxtr/filament-qrcode/actions?query=workflow%3Arun-tests+branch%3Amain)
+[![Plumb score](https://plumbphp.dev/badges/linkxtr/filament-qrcode/composite.svg)](https://plumbphp.dev/packages/linkxtr/filament-qrcode)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE.md)
 [![PHP Version](https://img.shields.io/badge/PHP-8.4%20%7C%208.5-blue.svg?style=flat-square)](https://php.net)
 [![Laravel Version](https://img.shields.io/badge/Laravel-12%20%7C%2013-red.svg?style=flat-square)](https://laravel.com)
